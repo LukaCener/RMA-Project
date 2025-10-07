@@ -24,7 +24,7 @@
 
         <meta-data
             android:name="com.google.android.geo.API_KEY"
-            android:value="AIzaSyDLP5mFiv-CSqWY9ZP2iqMOE15LI1VPdB8" />
+            android:value="${mapsApiKey}" />
 
         <activity
             android:name=".MainActivity"
